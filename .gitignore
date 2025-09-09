@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# IntelliJ / Rider / IDEA
+.idea/
+*.iml
+out/
+build/
+
+# Java / Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.gradle/
